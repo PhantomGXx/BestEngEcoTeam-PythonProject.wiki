@@ -1,21 +1,21 @@
 # Welcome to the BestEngEcoTeam-PythonProject wiki!
 
-شرح تمرین:
+## شرح تمرین:
 
 قبل شروع برنامه نویسی در [فایل جوپیتر EE-Project-BEET.ipynb,](https://github.com/PhantomGXx/BestEngEcoTeam-PythonProject/wiki/EE-PROJECT-BEET.ipynb) باید کتابخانه های مورد نیاز برای برنامه پایتون را وارد کنیم.
-Numpy
-Pandas
-Matplotlib.pyplot
-Sklearn.linear_model
-Sklearn.metrics
+* Numpy
+* Pandas
+* Matplotlib.pyplot
+* Sklearn.linear_model
+* Sklearn.metrics
 و همراه آن هم فایل پایتون که در آن تابع های اقتصاد مهندسی نوشته شد.
 اسم این فایل EE_PROJECT_BEET_FUNCTIONS.py است و در آن تابع های اقتصاد مهندسی مانند تبدیل ارزش فعلی به ارزش آینده با گرفتن تعداد سال, بهره سالانه و ارزش فعلی.
      
-(1):Data Retrieval  و Null Managing### 
+### (1):Data Retrieval  و Null Managing
 در این بخش ما با وارد کردن دیتا ما (فایل csv) به داخل برنامه, اطلاعات مربوط به آن را مشاهده می کنیم و می بینیم که سه عدد داده Null وجود دارد, که با میانگین گرفتن از داده قبل و بعد اون داده, آن را از null بودن درمیاریم.
 
 
-(2): Data Prediction – Worker Salalries### 
+### (2): Data Prediction – Worker Salaries
 در این بخش ما با دستمزد کارگارن شروع می کنیم که با داشتن داده ها از سال 1990 تا 2022, ما تا سال 2050 را با رگرسیون خطی می توانیم حدس بزنیم.
 
 (3): Worker Salaries Visualization & Regression Line 
@@ -59,7 +59,8 @@ Sklearn.metrics
 row:profit=(price-material_1-material_2 )×demand-Salary
 و با جستجو در جدول, بدست میاوریم که آخرین سالی که سود شرکت مثبت است, سال 2035 است (با سود 241 دلار).
 
-خواسته 2) فرض میگیرم داده های ما, همان داده های خواسته 1 است (یعنی جدولی که دارای ستون سود است به اسم discount_df)
+خواسته 2) فرض میگیرم داده های ما, همان داده های خواسته 1 است
+(یعنی جدولی که دارای ستون سود است به اسم discount_df)
 اول, سود سال های 2022 تا 2032 را در لیستی قرار میدهیم و در 0.25 ضرب می کنیم که سود مخصوص ذی نفع شرکت بدست بیاد. و از آن, 20% مورد نظر هر سال را بدست میاریم که باید نگهداری کنیم.
 
 و با فرض اینکه بهره سالانه 10% است, ارزش فعلی لیست بالا را بدست میاوریم و بعد آن را تبدیل به مقدار ثابتی که 10 ساله پرداخت می شود (A) می کنیم.
